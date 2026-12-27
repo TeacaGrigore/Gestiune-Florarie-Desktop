@@ -1,0 +1,20 @@
+# Diagrama Use Case
+
+## Sistem
+Gestiune-Florarie-Desktop
+
+## Actori
+- Administrator
+- Angajat
+
+## Cazuri de utilizare
+- Autentificare
+- Vizualizare produse
+- Adăugare flori
+- Modificare produse
+- Verificare stoc
+- Înregistrare comandă
+- Vizualizare vânzări
+
+## Descriere
+Administratorul gestionează produsele, stocurile și vânzările. Angajatul poate vizualiza produsele și înregistra comenzile clienților.

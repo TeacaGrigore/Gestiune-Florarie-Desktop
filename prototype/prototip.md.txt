@@ -1,0 +1,10 @@
+# Prototipul aplicatiei
+
+Aplicatia Gestiune-Florarie-Desktop va conține următoarele ecrane:
+
+1. Pagina principală – prezentarea produselor.
+2. Pagina de gestionare a florilor – adăugarea și modificarea produselor.
+3. Pagina comenzilor – înregistrarea comenzilor.
+4. Pagina stocurilor – verificarea produselor disponibile.
+
+Prototipul va fi realizat în Figma.
